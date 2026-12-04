@@ -1,0 +1,62 @@
+### IntelliJ IDEA ###
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+.kotlin
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+
+### Maven ###
+target/
+
+### PlayZone: Secrets (절대 커밋 금지) ###
+.env
+.env.*
+!.env.example
+
+### PlayZone: Database (유저 데이터) ###
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+data/
+
+### PlayZone: Logs ###
+logs/
+*.log
+### PlayZone: IDE (개인 설정) ###
+.idea/
+*.iml
+*.iml.bak
+
+### PlayZone: DB 백업 ###
+backups/
+
+### 로컬 AI 도구 설정 (봇 코드가 아님) ###
+.claude/
+skills-lock.json
